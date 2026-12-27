@@ -13,7 +13,7 @@ importers:
         version: 13.0.4(supports-color@5.5.0)
       keep-a-changelog:
         specifier: ^3.0.0
-        version: 3.2.0
+        version: 3.4.0
 
 packages:
 
@@ -232,9 +232,9 @@ packages:
     resolution: {integrity: sha512-+N0ngpO3e7cRUWOJAS7qw0IZIVc6XPrW4MlFBdD066F2L4k1L6ker3hLqSq7iXxU5tgS4WGkIUElWn5vogAEnw==}
     engines: {node: ^18.17.0 || >=20.5.0}
 
-  ini@6.0.0:
-    resolution: {integrity: sha512-IBTdIkzZNOpqm7q3dRqJvMaldXjDHWkEDfrwGEQTs5eaQMWV+djAhR+wahyNNMAa+qpbDUhBMVt4ZKNwpPm7xQ==}
-    engines: {node: ^20.17.0 || >=22.9.0}
+  ini@7.0.0:
+    resolution: {integrity: sha512-ifK0CgjALofS5bkrcTy4RaQ9Vx2Knf/eLeIO+NaswQEpH1UblrtTSCIvN71qQDMq0PeQ/SSPojvEJp9vvvfr+w==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
   is-number@7.0.0:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
@@ -259,8 +259,8 @@ packages:
   jws@3.2.2:
     resolution: {integrity: sha512-YHlZCB6lMTllWDtSPHz/ZXTsi8S00usEV6v1tjq8tOUZzw7DpSDWVXjXDre6ed1w/pd495ODpHZYSdkRTsa0HA==}
 
-  keep-a-changelog@3.2.0:
-    resolution: {integrity: sha512-cIaGe9+A6rzZC3jWxDxBbXA3u1/3xS/eJBNDBDDoZcrRrI3hoH2B+7K5UaA0v90rT4R6DanqhUYKFQiJG2APbg==}
+  keep-a-changelog@3.4.0:
+    resolution: {integrity: sha512-rWibw971EX67kOr16wHNUf8fZbrDU1KzfVKo2rM6tecXsRsNAC5BKK9SgBDbiPhIW3On30+7/FtZNObSlpGUkw==}
     hasBin: true
 
   lodash.find@4.6.0:
@@ -713,7 +713,7 @@ snapshots:
 
   ini@5.0.0: {}
 
-  ini@6.0.0: {}
+  ini@7.0.0: {}
 
   is-number@7.0.0: {}
 
@@ -745,9 +745,9 @@ snapshots:
       jwa: 1.4.1
       safe-buffer: 5.2.1
 
-  keep-a-changelog@3.2.0:
+  keep-a-changelog@3.4.0:
     dependencies:
-      ini: 6.0.0
+      ini: 7.0.0
       semver: 7.8.6
 
   lodash.find@4.6.0: {}
