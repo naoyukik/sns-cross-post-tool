@@ -15,5 +15,96 @@ Cargo.lock
 
 .idea/
 /.env
-/node_modules
 /message.json
+
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Added by cargo
+
+/target
+
+# npm package
+/node_modules
+
+# Mise settings
+mise.toml
+
+# Python settings
+uv.lock
+pyproject.toml
+__pycache__
+
+*.pem
+*.crt
+
+# Exclude everything below this point from gminiignore
+# local files
+# A folder for storing files you want to manage but not commit
+*.local
+
+# AI files
+*.local.*
+AGENTS.override.md
+.inline-review-notes
+
+# Gemini CLI
+.gemini/settings.json
+
+# Codex CLI
+.codex/config.toml
+
+# Junie CLI
+.junie
+
+# Antigravity
+.antigravitycli
+
+# MemPalace per-project files
+mempalace.yaml
+entities.json
+.worktreeinclude
