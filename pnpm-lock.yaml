@@ -10,7 +10,7 @@ importers:
     devDependencies:
       danger:
         specifier: ^14.0.0
-        version: 14.2.2(supports-color@10.2.2)
+        version: 14.3.0(supports-color@10.2.2)
       keep-a-changelog:
         specifier: ^3.0.0
         version: 3.4.0
@@ -124,8 +124,8 @@ packages:
   core-js@3.41.0:
     resolution: {integrity: sha512-SJ4/EHwS36QMJd6h/Rg+GyR4A5xE0FSI3eZ+iBVpfqf1x0eTSg1smWLHrA+2jQThZSh97fmSgFSU8B61nxosxA==}
 
-  danger@14.2.2:
-    resolution: {integrity: sha512-nhGNYvwg4Ehuz9ICCHiJSLoHjIb7guD1nxBObCCRP1y1MygkNf1WfFuj70PmE2sTG5b7Ns7AD6byBt4ZlYEHwQ==}
+  danger@14.3.0:
+    resolution: {integrity: sha512-oDaeUMj9EzVO90hi2ASw9GcWqIlREFV00dWXezVUbU1JasosBi3au5xbVHH6rDS8c69Q3JcEXK+Uv+h9eoa4Qw==}
     engines: {node: '>=18.20.0'}
     hasBin: true
     peerDependencies:
@@ -500,7 +500,7 @@ snapshots:
 
   core-js@3.41.0: {}
 
-  danger@14.2.2(supports-color@10.2.2):
+  danger@14.3.0(supports-color@10.2.2):
     dependencies:
       '@gitbeaker/rest': 43.8.0
       '@octokit/rest': 20.1.2
